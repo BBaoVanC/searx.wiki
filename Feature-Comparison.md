@@ -1,5 +1,3 @@
-# Feature Comparison
-
 **NOTE: This list is in no particular order and could be out of date**
 
 ## General Changes
